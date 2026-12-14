@@ -1,0 +1,5 @@
+.env
+out/
+target/
+data/
+*.class
